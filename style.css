@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  /* background-color: #333; */
+  line-height: 1.6;
+}
+header {
+  text-align: center;
+  justify-content: center;
+  color: white;
+  padding: 60px;
+  background: linear-gradient(115deg, #2fc4b7, #d004e3);
+}
+header h1 {
+  margin-bottom: 15px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 3rem;
+}
+p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #24ed05;
+  font-weight: bolder;
+  font-size: 2.3rem;
+}
+.about-me,
+.projects,
+.contact {
+  margin-bottom: 2rem;
+}
+.about {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.main-text {
+  max-width: 600px;
+}
+.image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10%;
+  margin-bottom: 10px;
+}
+.about p {
+  max-width: 800px;
+  line-height: 1.6;
+  align-items: center;
+  font-size: 1.4rem;
+}
+.project {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.project-card {
+  max-width: 300px;
+  box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.project-card > img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.content{
+    padding: 10px;
+}
+.content input,
+textarea {
+  width: 100%;
+  max-width: 600px;
+  padding: 0.8rem;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.content p {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+button {
+  width: 600px;
+  padding: 5px;
+  border-radius: 7px;
+  color: white;
+  background-color: #24ed05;
+  font-size: 1rem;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  border-radius: 7px;
+  font-size: 1.4rem;
+}
